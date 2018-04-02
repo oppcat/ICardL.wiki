@@ -1,0 +1,8 @@
+Welcome to the ICardL wiki!
+
+http://www.sohu.com/a/214814904_100089003
+
+https://www.zuanke8.com/thread-4482755-1-1.html
+
+Diy+ 留学生
+http://www.3798.com/article-12991-1.html
