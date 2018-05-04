@@ -6,3 +6,8 @@ https://www.zuanke8.com/thread-4482755-1-1.html
 
 Diy+ 留学生
 http://www.3798.com/article-12991-1.html
+
+
+VSCode插件大全
+
+https://www.zhihu.com/question/58165388
