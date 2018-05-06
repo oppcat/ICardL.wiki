@@ -18,3 +18,7 @@ height： 500px;
 		.c2 {
 			display: table-cell;
 		}
+
+
+Table -tablecell常用的布局 总结
+http://www.css88.com/archives/6308
