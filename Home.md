@@ -11,3 +11,7 @@ http://www.3798.com/article-12991-1.html
 VSCode插件大全
 
 https://www.zhihu.com/question/58165388
+
+使用原声的JavaScript实现Event方法 【编写一个通用的事件监听函数】
+
+https://blog.csdn.net/jayjj214/article/details/79748935
