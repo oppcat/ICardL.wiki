@@ -15,3 +15,6 @@ https://www.zhihu.com/question/58165388
 使用原声的JavaScript实现Event方法 【编写一个通用的事件监听函数】
 
 https://blog.csdn.net/jayjj214/article/details/79748935
+
+vue组建库
+https://shimo.im/doc/LkpdnWxM1j40BDJj/
