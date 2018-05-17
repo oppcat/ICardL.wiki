@@ -18,3 +18,5 @@ https://blog.csdn.net/jayjj214/article/details/79748935
 
 vue组建库
 https://shimo.im/doc/LkpdnWxM1j40BDJj/
+
+vue-ssr-starter-kit-master
