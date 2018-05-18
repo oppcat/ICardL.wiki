@@ -20,3 +20,6 @@ vue组建库
 https://shimo.im/doc/LkpdnWxM1j40BDJj/
 
 vue-ssr-starter-kit-master
+
+AWS
+https://blog.csdn.net/Dancen/article/details/79524960
