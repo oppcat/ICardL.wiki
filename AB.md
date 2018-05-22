@@ -3,6 +3,26 @@
         <div class="btn-area">
             <XButton v-for="(item, index) in avilableMoney" class="btnSpace" :key="index+1" :isPrimary="currentIndex == index" :obj="{'key':index,'value':item}"  @clickThis="myClick">{{item}}</XButton>
         </div>
+        <div class="time-line-list">
+            <div class="time-line-item">
+                <p class="content">我是内容</p>
+            </div>
+            <div class="time-line-item">
+                <p class="content">我是内容</p>
+            </div>
+            <div class="time-line-item">
+                <p class="content">我是内容</p>
+            </div>
+            <div class="time-line-item">
+                <p class="content">我是内容</p>
+            </div>
+            <div class="time-line-item">
+                <p class="content">我是内容</p>
+            </div>
+            <div class="time-line-item">
+                <p class="content">我是内容</p>
+            </div>
+        </div>
     </div>
 </template>
 <script>
@@ -67,7 +87,45 @@
             margin-top: r(5);
         }
     }
+    .time-line-list {
+        .time-line-item {
+            padding-left: 30px;
+            .content {
+                position: relative;
+                padding-left: 15px;
+                font-size: 16px;
+                color: blue;
+                &:before {
+                    content: "•";
+                    background-color: transparent;
+                    color: blue;
+                    font-weight: bold;
+                    position: absolute;
+                    left: 0;
+                    font-size: r(40);
+                    top: -20px;
+                }
+                &:after {
+                   content: " ";
+                   display: block;
+                   width: 1px;
+                   height: 15px;
+                   border-left: 1px solid blue;
+                   position: absolute;
+                   top: 15px;
+                   left: 7px;
+                }
+            }
+            &:last-child {
+                    .content:after{
+                        visibility: hidden;
+                        content: "";
+                    }
+                }
+        }
+    }
 </style>
+
 
 
 //index Xbutton
